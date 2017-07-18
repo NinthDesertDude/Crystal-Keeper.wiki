@@ -1,0 +1,2 @@
+Users, see the [User Documentation](https://github.com/JoshuaLamusga/Crystal-Keeper/wiki/User-Documentation).  
+Developers, see the [Developer Documentation](https://github.com/JoshuaLamusga/Crystal-Keeper/wiki/Developer-Documentation).
