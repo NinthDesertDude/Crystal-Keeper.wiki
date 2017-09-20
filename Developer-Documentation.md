@@ -20,18 +20,15 @@ There are no official releases yet.
 - Consider undo and redo support.
 
 ## Improvements to Make
-- Create field types for the mineral groupings and localities.
 - Be able to delete templates.
 - Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
 - Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
-- Ensure image sizes are set to a standard amount. Currently, taller-than-wide images are made larger by animated images. Thumbnails are handled fine.
 - Right-click context menu for template fields that includes rename, delete, add new.
 - Right-click context menu for images to have image size and animation speed set.
 - Create a registry entry so you can have open recent... files (up to 10).
 - Add the ability to view entries by image in the collections, groupings, and then treeview.
 - Implement displaying X extra images, and whether they are displayed right, under, left, or above the current image. If left, make left-aligned, etc.
 - When the right column is disabled, have it completely disabled. That is, the ability to move things to/from the right column should be wholly impossible and the right arrow should be disabled.
-- Unretrieved data is currently ignored silently, but maybe displaying a little icon to indicate a broken link would work better. An icon for empty / new images would be nice to display.
 - Filter by should default to the first data type found. If clicking on a collection, group, or entry and the previous data type exists in this list too, then keep it. Otherwise, clear and default to the first data type found. Possibly keep track of the chosen filter for each collection and group.
 - Right-click context menu for treeview items to rename, delete, duplicate, etc.
 - Support the option to embed image data.
