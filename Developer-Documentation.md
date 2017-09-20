@@ -20,9 +20,7 @@ There are no official releases yet.
 - Consider undo and redo support.
 
 ## Improvements to Make
-- Merge the mineral names from mindat's A-Z listing to get common names. Other mineral information will be left blank.
 - Create field types for the mineral groupings and localities.
-- Make mineral property lists display mineral names, but input the associated property instead of searching for that property directly (searching mineral formulas is not fun).
 - Be able to delete templates.
 - Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
 - Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
