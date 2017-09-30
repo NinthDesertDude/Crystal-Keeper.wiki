@@ -7,7 +7,6 @@ There are no official releases yet.
 ## Features to Add
 - Support printing.
 - Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
-- Swapping the DlgImgDisplay with the pan and zoom version from ImageDraw thing.
 - Include design decisions and how to add content to developer wiki. Create user documentation.
 - Provide rich-text functionality to textboxes.
 - Consider export functionality for exporting a collection.
@@ -20,20 +19,14 @@ There are no official releases yet.
 - Consider undo and redo support.
 
 ## Improvements to Make
-- Be able to delete templates.
 - Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
 - Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
 - Right-click context menu for template fields that includes rename, delete, add new.
 - Right-click context menu for images to have image size and animation speed set.
-- Create a registry entry so you can have open recent... files (up to 10).
-- Add the ability to view entries by image in the collections, groupings, and then treeview.
-- Implement displaying X extra images, and whether they are displayed right, under, left, or above the current image. If left, make left-aligned, etc.
-- When the right column is disabled, have it completely disabled. That is, the ability to move things to/from the right column should be wholly impossible and the right arrow should be disabled.
-- Filter by should default to the first data type found. If clicking on a collection, group, or entry and the previous data type exists in this list too, then keep it. Otherwise, clear and default to the first data type found. Possibly keep track of the chosen filter for each collection and group.
 - Right-click context menu for treeview items to rename, delete, duplicate, etc.
+- Add the ability to view entries by image in the collections, groupings, and then treeview.
 - Support the option to embed image data.
 - Have mute and loop options for the movie media.
-- Add all mineral preferences. Autosaving every X minutes and keeping up to Y auto saves, as well as giving the entry name mineral name suggestions.
 
 ## Code Refactoring
 - Move all English text into globalization strings to localize in other languages.
