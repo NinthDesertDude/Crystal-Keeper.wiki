@@ -5,10 +5,11 @@ This section will be completed later.
 There are no official releases yet.
 
 ## Features to Add
-- Support printing.
+- Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
+- Add the ability to view entries by image in the collections, groupings, and then treeview.
+- Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
 - Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
 - Include design decisions and how to add content to developer wiki. Create user documentation.
-- Consider export functionality for exporting a collection.
 
 ## Features to Consider
 - Consider adding tools to analyze all data.
@@ -16,14 +17,12 @@ There are no official releases yet.
 - Implement caching pages for embedded pages (the database option "Store internet data for offline access").
 - Option to encrypt the file and decrypt it using a password. The encrypted contents will be prefixed with a legible version number and bool indicating it's encrypted.
 - Consider undo and redo support.
+- Consider export functionality for exporting a collection.
 
 ## Improvements to Make
-- Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
-- Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
 - Right-click context menu for template fields that includes rename, delete, add new.
 - Right-click context menu for images to have image size and animation speed set.
 - Right-click context menu for treeview items to rename, delete, duplicate, etc.
-- Add the ability to view entries by image in the collections, groupings, and then treeview.
 - Support the option to embed image data.
 - Have mute and loop options for the movie media.
 
