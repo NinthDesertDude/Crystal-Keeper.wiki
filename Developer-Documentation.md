@@ -5,7 +5,6 @@ This section will be completed later.
 There are no official releases yet.
 
 ## Features to Add
-- Implement auto-adding minerals to groups. The property is already added to groups automatically when created, but verify that it's saved and loaded as well.
 - Add the ability to view entries by image in the collections, groupings, and then treeview.
 - Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
 - Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
