@@ -6,7 +6,6 @@ There are no official releases yet.
 
 ## Features to Add or Consider
 - Include design decisions and how to add content to developer wiki. Create user documentation.
-- Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
 - Consider adding tools to analyze all data.
 - Consider implementing embedded web browsing.
 - Implement caching pages for embedded pages (the database option "Store internet data for offline access").
