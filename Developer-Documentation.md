@@ -22,7 +22,6 @@ There are no official releases yet.
 - Have mute and loop options for the movie media.
 
 ## Code Refactoring
-- Move all English text into globalization strings to localize in other languages.
 - Verify all naming patterns between files is maintained, e.g. "project" not "proj", "gui" not "_gui". Spacing should be consistent and comments should be meaningful / relevant.
 - Hover mouse over every function and make sure that all exceptions are handled with correct verbage for each one. Log all exceptions in full. Visit existing exceptions to ensure they are logged correctly.
 - Add methods to the project to set the data for a given dataitem of the proper type.
