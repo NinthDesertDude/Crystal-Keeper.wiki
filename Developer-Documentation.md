@@ -4,12 +4,9 @@ This section will be completed later.
 ## Changelog
 There are no official releases yet.
 
-## Features to Add
-- Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
-- Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
+## Features to Add or Consider
 - Include design decisions and how to add content to developer wiki. Create user documentation.
-
-## Features to Consider
+- Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
 - Consider adding tools to analyze all data.
 - Consider implementing embedded web browsing.
 - Implement caching pages for embedded pages (the database option "Store internet data for offline access").
