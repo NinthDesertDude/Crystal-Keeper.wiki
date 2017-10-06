@@ -5,7 +5,6 @@ This section will be completed later.
 There are no official releases yet.
 
 ## Features to Add
-- Add the ability to view entries by image in the collections, groupings, and then treeview.
 - Add tooltips for everything. This means having a public method for the display gui to set the tooltip.
 - Be able to associate .mdat files with the program and open them via command line / dbl-clicking.
 - Include design decisions and how to add content to developer wiki. Create user documentation.
