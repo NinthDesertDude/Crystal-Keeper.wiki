@@ -4,20 +4,13 @@ This section will be completed later.
 ## Changelog
 There are no official releases yet.
 
-## Features to Add or Consider
+## Roadmap
 - Include design decisions and how to add content to developer wiki. Create user documentation.
-- Consider adding tools to analyze all data.
-- Consider implementing embedded web browsing.
-- Implement caching pages for embedded pages (the database option "Store internet data for offline access").
 - Option to encrypt the file and decrypt it using a password. The encrypted contents will be prefixed with a legible version number and bool indicating it's encrypted.
-- Consider undo and redo support.
 - Consider export functionality for exporting a collection.
-
-## Improvements to Make
 - Right-click context menu for template fields that includes rename, delete, add new.
 - Right-click context menu for images to have image size and animation speed set.
 - Right-click context menu for treeview items to rename, delete, duplicate, etc.
-- Support the option to embed image data.
 - Have mute and loop options for the movie media.
 
 ## Code Refactoring
