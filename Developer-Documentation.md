@@ -8,10 +8,6 @@ There are no official releases yet.
 - Include design decisions and how to add content to developer wiki. Create user documentation.
 - Option to encrypt the file and decrypt it using a password. The encrypted contents will be prefixed with a legible version number and bool indicating it's encrypted.
 - Consider export functionality for exporting a collection.
-- Right-click context menu for template fields that includes rename, delete, add new.
-- Right-click context menu for images to have image size and animation speed set.
-- Right-click context menu for treeview items to rename, delete, duplicate, etc.
-- Have mute and loop options for the movie media.
 
 ## Code Refactoring
 - Verify all naming patterns between files is maintained, e.g. "project" not "proj", "gui" not "_gui". Spacing should be consistent and comments should be meaningful / relevant.
