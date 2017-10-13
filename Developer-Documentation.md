@@ -8,6 +8,10 @@ There are no official releases yet.
 - Include design decisions and how to add content to developer wiki. Create user documentation.
 - Option to encrypt the file and decrypt it using a password. The encrypted contents will be prefixed with a legible version number and bool indicating it's encrypted.
 - Consider export functionality for exporting a collection.
+- Single entries for collections/groupings are not centered with normal screen size.
+- Database, Grouping, and Collection pages don't show the first treeview child's dataitem as centered.
+- Can't scroll when hovered over images in entry view/edit.
+- Scrollbars are printed.
 
 ## Code Refactoring
 - Verify all naming patterns between files is maintained, e.g. "project" not "proj", "gui" not "_gui". Spacing should be consistent and comments should be meaningful / relevant.
